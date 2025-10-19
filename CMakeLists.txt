@@ -56,7 +56,7 @@ set(CPACK_PACKAGE_VERSION "1.0.0")
 set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "A secure and modern password generator")
 set(CPACK_PACKAGE_VENDOR "Bekir Efe Öztürk")
 set(CPACK_PACKAGE_CONTACT "efeoztrk23@proton.me")
-set(CPACK_PACKAGE_HOMEPAGE_URL "https://github.com/efe-ozturk/KriptonGui")
+set(CPACK_PACKAGE_HOMEPAGE_URL "https://github.com/dethrandir23/kripton-gui")
 
 set(CPACK_RPM_PACKAGE_NAME "KriptonGui")
 set(CPACK_RPM_PACKAGE_RELEASE "1")
