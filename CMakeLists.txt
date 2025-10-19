@@ -57,6 +57,11 @@ install(FILES
     DESTINATION ${CMAKE_INSTALL_PREFIX}/share/applications
 )
 
+install(FILES
+    ${CMAKE_CURRENT_SOURCE_DIR}/org.kriptongui.KriptonGui.metainfo.xml 
+    DESTINATION ${CMAKE_INSTALL_PREFIX}/share/metainfo
+)
+
 install(TARGETS KriptonGui
     LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
 )

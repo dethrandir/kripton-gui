@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop">
+  
+  <id>org.kriptongui.KriptonGui</id>
+  
+  <summary>A secure and modern password generator</summary>
+  
+  <developer_name>Bekir Efe Öztürk</developer_name>
+
+  <metadata_license>CC0-1.0</metadata_license> 
+  <project_license>GPL-3.0-only</project_license>
+
+  <icon type="cached" name="org.kriptongui.KriptonGui"/>
+  
+  <description>
+    <p>
+      KriptonGui is a cross-platform, modern and secure password generator 
+      built with Qt6/QML. It uses the kripton-core library to provide high
+      entropy passwords.
+    </p>
+    <p>
+      This application focuses on security, usability, and a modern user interface 
+      designed with Qt Quick Controls 2.
+    </p>
+  </description>
+
+  <categories>
+    <category>Utility</category>
+    <category>Security</category>
+    <category>Development</category>
+  </categories>
+  
+  <url type="homepage">https://github.com/dethrandir23/kripton-gui</url>
+  <url type="bugtracker">https://github.com/dethrandir23/kripton-gui/issues</url>
+  <url type="help">https://github.com/dethrandir23/kripton-gui</url>
+
+  <releases>
+    <release version="1.0.0" date="2025-10-20">
+      <description>
+        <p>Initial stable release of KriptonGui.</p>
+        <ul>
+          <li>Core password generation features implemented.</li>
+          <li>QML based modern user interface.</li>
+          <li>Added RPM package for Fedora/Red Hat systems.</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+  
+  <provides>
+    <binary>appKriptonGui</binary>
+  </provides>
+
+</component>
