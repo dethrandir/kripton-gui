@@ -1,6 +1,6 @@
 <RCC>
     <qresource prefix="/">
         <file>icons/copy.png</file>
-        <file>icons/kriptongui.png</file>
+        <file>icons/org.kriptongui.KriptonGui.png</file>
     </qresource>
 </RCC>
