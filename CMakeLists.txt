@@ -19,7 +19,7 @@ qt_add_executable(appKriptonGui
     Resource.qrc
 )
 
-qt_add_qml_module(appKriptonGui
+qt_add_qml_module(KriptonGui
     URI KriptonGui
     VERSION 1.0
     QML_FILES
@@ -39,6 +39,7 @@ target_link_libraries(appKriptonGui
     PRIVATE Qt6::Quick
     kriptoncore
     Qt6::QuickControls2
+    KriptonGui
 )
 
 include(GNUInstallDirs)
@@ -46,6 +47,18 @@ install(TARGETS appKriptonGui
     BUNDLE DESTINATION .
     LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
+)
+install(FILES
+    ${CMAKE_CURRENT_SOURCE_DIR}/icons/kriptongui.png
+    DESTINATION ${CMAKE_INSTALL_PREFIX}/share/icons/hicolor/128x128/apps
+)
+install(FILES
+    ${CMAKE_CURRENT_SOURCE_DIR}/kriptongui.desktop
+    DESTINATION ${CMAKE_INSTALL_PREFIX}/share/applications
+)
+
+install(TARGETS KriptonGui
+    LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
 )
 
 # ===== CPACK =====

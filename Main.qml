@@ -157,7 +157,7 @@ Window {
                     icon.source: "qrc:/icons/copy.png"
                     visible: (result_text.length > 0)
                     onClicked: {
-                        copyUtils.CopyToClipboard(result_text.text)
+                        copyUtils.CopyToClipboard(finalPassword )
                         copied_popup.open()
                     }
                 }

@@ -5,6 +5,7 @@
 #include <QGuiApplication>
 #include <QQmlApplicationEngine>
 #include <QQuickStyle>
+#include <QIcon>
 #include "libs/kripton-core/include/KriptonCore.hpp"
 
 
@@ -71,6 +72,7 @@ int main(int argc, char *argv[])
 {
 
     QGuiApplication app(argc, argv);
+    app.setWindowIcon(QIcon("qrc:/icons/kriptongui.png"));
     QQuickStyle::setStyle("Material");
 
     PasswordUtils passwordUtils;
