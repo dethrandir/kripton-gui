@@ -1,0 +1,11 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.0
+Name=Kripton GUI
+GenericName=Password Generator
+Comment=A simple password generator
+Exec=/usr/bin/appKriptonGui
+Icon=kriptongui
+Terminal=false
+Type=Application
+Categories=Utility;Security;
