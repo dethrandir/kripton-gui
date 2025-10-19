@@ -1,6 +1,6 @@
 # KriptonGui Password Generator
 
-![KriptonGui Interface](https://raw.githubusercontent.com/dethrandir23/kripton-gui/main/assets/screenshot.png?raw=true)
+![KriptonGui Interface](https://github.com/dethrandir23/kripton-gui/blob/main/assets/screenshot.png?raw=true)
 
 **KriptonGui** is a modern, cross-platform, and secure password generator built with Qt6/QML, powered by the [`kripton-core`](https://github.com/dethrandir23/kripton-core) library. It provides a user-friendly interface to generate high-entropy passwords with ease.
 
