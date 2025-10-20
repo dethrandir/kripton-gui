@@ -48,6 +48,13 @@ install(TARGETS appKriptonGui
     LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
+# YENİ İKON KURULUMU (Standart boyutlara göre)
+
+install(FILES
+    ${CMAKE_CURRENT_SOURCE_DIR}/icons/org.kriptongui.KriptonGui.png
+    DESTINATION ${CMAKE_INSTALL_PREFIX}/share/icons/hicolor/64x64/apps
+)
+
 install(FILES
     ${CMAKE_CURRENT_SOURCE_DIR}/icons/org.kriptongui.KriptonGui.png
     DESTINATION ${CMAKE_INSTALL_PREFIX}/share/icons/hicolor/128x128/apps
