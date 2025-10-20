@@ -49,11 +49,21 @@ install(TARGETS appKriptonGui
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
 
+install(FILES
+    ${CMAKE_CURRENT_SOURCE_DIR}/icons/kriptongui.png
+    DESTINATION ${CMAKE_INSTALL_PREFIX}/share/icons/hicolor/128x128/apps
+)
 
 install(FILES
     ${CMAKE_CURRENT_SOURCE_DIR}/icons/org.kriptongui.KriptonGui.svg
     DESTINATION ${CMAKE_INSTALL_PREFIX}/share/icons/hicolor/128x128/apps
 )
+
+install(FILES
+    ${CMAKE_CURRENT_SOURCE_DIR}/icons/org.kriptongui.KriptonGui.svg
+    DESTINATION ${CMAKE_INSTALL_PREFIX}/share/icons/hicolor/scalable/apps
+)
+
 install(FILES
     ${CMAKE_CURRENT_SOURCE_DIR}/kriptongui.desktop
     DESTINATION ${CMAKE_INSTALL_PREFIX}/share/applications
