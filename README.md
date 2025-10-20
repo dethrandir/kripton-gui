@@ -9,6 +9,8 @@
 
 ---
 
+![Demo](assets/demo.gif)
+
 ## ✨ Features
 
 * **Adjustable Password Length:** Create passwords between 4 and 250 characters.
